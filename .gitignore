@@ -1,0 +1,15 @@
+# Photoshop source files (large binary)
+*.psd
+
+# Claude Code config (keep commands/ but not settings)
+.claude/settings.json
+.claude/settings.local.json
+
+# Claude Code internal files
+skills-lock.json
+.agents/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
